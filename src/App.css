@@ -1,0 +1,24 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.app h1 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: #1a1a1a;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
