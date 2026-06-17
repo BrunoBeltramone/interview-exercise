@@ -4,14 +4,14 @@ import './App.css'
 
 function App() {
   // TODO: Reemplazar este valor fijo por un estado usando useState
-  // Ejemplo: const [enabled, setEnabled] = useState(true)
   const enabled = true
+  // TODO: Enviar el estado como prop al componente ExampleComponent
 
   return (
     <div className="app">
       <h1>Interview Exercise</h1>
 
-      <ExampleComponent enabled={enabled} />
+      <ExampleComponent />
 
       {/* TODO: Agregar un botón que alterne el valor de `enabled`
           Al hacer clic debería cambiar de true a false y viceversa.

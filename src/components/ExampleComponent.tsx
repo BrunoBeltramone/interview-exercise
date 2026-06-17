@@ -1,28 +1,16 @@
-// TODO 1: Agregar useEffect al import (ya está useState importado)
-import { useState } from 'react'
 import './ExampleComponent.css'
 
-interface ExampleProps {
-  enabled: boolean
-}
+// TODO 1: Crear una interfaz para las props del componente y recibir un booleano
 
-export function ExampleComponent({ enabled }: ExampleProps) {
-  // TODO 2: Agregar un estado para el contador usando useState
-  // Ejemplo: const [count, setCount] = useState(0)
+export function ExampleComponent() {
 
-  // TODO 3: Agregar un useEffect que se ejecute cada vez que `enabled` cambie.
-  // Debe imprimir en consola: console.log("enabled changed", enabled)
-  // Recordá declarar correctamente el array de dependencias.
+  // TODO 2: Agregar un useEffect que haga un console.log cada vez que la prop cambie.
 
   return (
     <div className="example-component">
       <h2>ExampleComponent</h2>
 
-      {/* TODO 4: Mostrar el valor del contador en pantalla (span o h3) */}
-
-      {/* TODO 5: Agregar un botón que incremente el contador en 1 al hacer clic */}
-
-      {/* TODO 6: Mostrar un texto que indique si el componente está habilitado o no.
+      {/* TODO 3: Mostrar un texto que indique si el componente está habilitado o no.
           Ejemplo: "Estado: habilitado" / "Estado: deshabilitado" */}
     </div>
   )

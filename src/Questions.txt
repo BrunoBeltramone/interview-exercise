@@ -1,0 +1,21 @@
+Pregunta 1:
+await getUser();
+await getBalance();
+await getTransactions();
+await getCards();
+
+La Home tarda 10 segundos.
+¿Cómo investigarías el problema?
+
+
+
+Pregunta 2:
+¿Qué diferencia hay entre una variable EXPO_PUBLIC y una variable de entorno normal?
+¿Qué es un OTA?
+
+
+
+Pregunta 3:
+Tenemos una wallet autocustodia y necesitamos guardar la seed phrase.
+
+¿Como la almacenarias?
