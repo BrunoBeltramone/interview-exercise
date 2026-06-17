@@ -15,22 +15,10 @@ Ejercicio técnico para evaluar conocimientos de React, TypeScript, Git y concep
 
 ### 1. Clonar el repositorio
 
-```bash
-git clone <url-del-repositorio>
-cd interview-exercise
-```
-
 ### 2. Instalar dependencias
-
-```bash
-npm install
-```
 
 ### 3. Ejecutar el proyecto
 
-```bash
-npm run dev
-```
 
 El proyecto estará disponible en `http://localhost:5173`.
 
@@ -40,22 +28,7 @@ El proyecto estará disponible en `http://localhost:5173`.
 
 Antes de empezar, creá una rama con tu nombre:
 
-```bash
-git checkout -b feature/interview-<tu-nombre>
-```
-
-Ejemplo:
-
-```bash
-git checkout -b feature/interview-juan
-```
-
 Una vez resuelto el ejercicio, commitear los cambios:
-
-```bash
-git add .
-git commit -m "solve interview exercise"
-```
 
 ---
 
